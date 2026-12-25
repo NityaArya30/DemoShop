@@ -1,0 +1,10 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# Written by scripts/setup-local.js: the shop's Dvaari API key. Never commit it.
+.env.local
+# Demo orders (local only).
+data/orders.json
+data/customer.json
+.DS_Store
